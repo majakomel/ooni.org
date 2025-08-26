@@ -1,5 +1,5 @@
 ---
-title: "Benutzerhandbuch: OONI Probe Desktop App"
+title: "Benutzerhandbuch: OONI Probe Desktop App v2"
 description: "Dieses Benutzerhandbuch enthält eine schrittweise Anleitung zur Verwendung der OONI Probe Desktop App."
 ---
 **Zuletzt aktualisiert:** 6 September 2022
